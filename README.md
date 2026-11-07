@@ -22,15 +22,16 @@ I'm currently expanding my knowledge in React while exploring UI/UX Design to cr
 ## 🚀 Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,python,wordpress,git,github,vscode,figma,ps" />
+  <img src="https://skillicons.dev/icons?i=html,css,ts,react,python,wordpress,git,github,vscode,ps" />
 </p>
 
 ### Languages & Technologies
 
 - HTML5
 - CSS3
-- JavaScript (ES6+)
+- JS/TS
 - React
+- Next.js
 - Python
 - WordPress
 
@@ -73,18 +74,6 @@ I'm continuously building new projects to strengthen my front-end development sk
 - UI Design Principles
 - UX Best Practices
 - Responsive Web Design
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Shakiba-Ahrari&show_icons=true&theme=tokyonight" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shakiba-Ahrari&layout=compact&theme=tokyonight" />
-
-</p>
 
 ---
 
