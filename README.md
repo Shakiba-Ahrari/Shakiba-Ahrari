@@ -1,6 +1,6 @@
 # Hi there 👋 I'm Shakiba Ahrari
 
-🎓 B.Sc. Student in Mathematics and Applications (Computer Science Orientation) at Ferdowsi University of Mashhad
+🎓 B.Sc. Student in Mathematics and Computer Science at Ferdowsi University of Mashhad
 
 💻 Front-End Developer passionate about building responsive, accessible, and user-friendly web applications.
 
@@ -10,7 +10,7 @@ I'm currently expanding my knowledge in React while exploring UI/UX Design to cr
 
 ## 👩‍💻 About Me
 
-- 🎓 B.Sc. Student in Mathematics and Applications (Computer Science Orientation) at Ferdowsi University of Mashhad
+- 🎓 B.Sc. Student in Mathematics and Computer Science at Ferdowsi University of Mashhad
 - 💻 Front-End Developer
 - 🌱 Currently learning and improving my skills in React
 - 🎨 Interested in UI Design and User Experience (UX)
